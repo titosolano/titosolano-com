@@ -21,7 +21,7 @@ What the site is, links and folder map: `README.md`. Where things stand: `docs/s
 - Vercel and Sanity don't depend on the local path.
 
 ## Projects
-- `projects/2026-11-site-screenshots/`: recover or create clean screenshots of Tito's websites for the next redesign (not urgent).
+- Planning notes that name past clients (e.g. the site-screenshots project) live in the files folder (`files/titosolano/titosolano-com/projects/`), never here: this repo is public.
 
 ## Identity
 - GitHub: `titosolano/titosolano-com` (public; renamed from `ts2026-astro` 2026-11-11).
